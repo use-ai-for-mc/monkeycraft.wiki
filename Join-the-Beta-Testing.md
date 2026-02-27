@@ -1,6 +1,6 @@
 MonkeyCraft has passed Beta App Review for Apple App Store. Now, you can join Public Testing for MonkeyCraft in iOS through TestFlight:
 
-https://testflight.apple.com/join/DVVjN5CP
+- https://testflight.apple.com/join/DVVjN5CP
 
 MonkeyCraft has passed Closed Testing for Google Play. Now, you can join Closed Testing for MonkeyCraft in Android, by first joining the tester Google Group:
 
