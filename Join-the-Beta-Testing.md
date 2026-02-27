@@ -8,4 +8,4 @@ MonkeyCraft has passed Closed Testing for Google Play. Now, you can join Closed 
 
 - Obtain the app: https://play.google.com/store/apps/details?id=com.chenweikeng.monkeycraft
 
-(The Closed Testing is currently limited to United States, Singapore, Canada, and United Kingdom. More countries/regions can be added. Please reach out to me through this Google Form: https://forms.gle/PtqC39zsr6Ld5khJ8 or download the [APK](https://github.com/weikengchen/monkeycraft/releases/download/flutter-v1.1.0/monkeycraft-1.1.0+3.apk) directly)
+The Closed Testing is currently limited to United States, Singapore, Canada, and United Kingdom. More countries/regions can be added. Please reach out to me through this Google Form: https://forms.gle/PtqC39zsr6Ld5khJ8 or download the [APK](https://github.com/weikengchen/monkeycraft/releases/download/flutter-v1.1.0/monkeycraft-1.1.0+3.apk) directly.
