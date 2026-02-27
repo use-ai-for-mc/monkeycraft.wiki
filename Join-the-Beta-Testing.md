@@ -1,6 +1,10 @@
+Install the MonkeyCraft mod. Fabric API and Cloth Config API for Minecraft 1.21.11 required.
+
+- Mod: https://github.com/weikengchen/monkeycraft/releases/download/v1.1.0/monkeycraft-1.1.0.jar
+
 MonkeyCraft has passed Beta App Review for Apple App Store. Now, you can join Public Testing for MonkeyCraft in iOS through TestFlight:
 
-- https://testflight.apple.com/join/DVVjN5CP
+- Join the TestFlight: https://testflight.apple.com/join/DVVjN5CP
 
 MonkeyCraft has passed Closed Testing for Google Play. Now, you can join Closed Testing for MonkeyCraft in Android, by first joining the tester Google Group:
 
